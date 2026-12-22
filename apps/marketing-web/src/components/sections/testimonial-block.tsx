@@ -31,17 +31,21 @@ export function TestimonialBlock() {
           <p className="mt-4 text-sm font-medium text-sky-100">
             — {active.author}, {active.role} at {active.company}
           </p>
-          <div className="mt-8 flex items-center justify-center gap-3 lg:justify-start">
+          <div className="mt-4 flex items-center justify-center lg:-ml-4 lg:justify-start">
             {TESTIMONIALS.map((_, i) => (
               <button
                 key={i}
                 type="button"
                 onClick={() => setActiveIndex(i)}
                 aria-label={`Show testimonial ${i + 1}`}
-                className={`h-2 rounded-full transition-all ${
-                  i === activeIndex ? "w-6 bg-white" : "w-2 bg-white/40 hover:bg-white/70"
-                }`}
-              />
+                className="inline-flex h-11 w-11 items-center justify-center"
+              >
+                <span
+                  className={`h-2 rounded-full transition-all ${
+                    i === activeIndex ? "w-6 bg-white" : "w-2 bg-white/40 hover:bg-white/70"
+                  }`}
+                />
+              </button>
             ))}
           </div>
         </MotionReveal>

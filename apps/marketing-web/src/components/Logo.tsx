@@ -7,7 +7,7 @@ interface LogoProps {
 
 export function Logo({ className = "", showText = true }: LogoProps) {
   return (
-    <Link href="/" className={`flex items-center gap-2.5 ${className}`}>
+    <Link href="/" className={`flex min-h-11 items-center gap-2.5 ${className}`}>
       <svg
         width="32"
         height="32"
