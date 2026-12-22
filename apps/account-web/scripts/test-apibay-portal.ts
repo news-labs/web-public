@@ -36,8 +36,8 @@ if (!allowed) throw new Error("allowlist should permit api.newsfork.com");
 const brandOk = sanitizeReturnUrl("https://koryy.com/auth/callback", config.accountOrigin);
 if (!brandOk) throw new Error("allowlist should permit koryy.com/auth/callback");
 
-const brandWww = sanitizeReturnUrl("https://www.tokyy.com/auth/callback", config.accountOrigin);
-if (!brandWww) throw new Error("allowlist should permit www.tokyy.com/auth/callback");
+const brandWww = sanitizeReturnUrl("https://www.suumuu.com/auth/callback", config.accountOrigin);
+if (!brandWww) throw new Error("allowlist should permit www.suumuu.com/auth/callback");
 
 const brandBadPath = sanitizeReturnUrl("https://koryy.com/ops/push", config.accountOrigin);
 const opsRetired = sanitizeReturnUrl("https://ops.koryy.com/domain", config.accountOrigin);

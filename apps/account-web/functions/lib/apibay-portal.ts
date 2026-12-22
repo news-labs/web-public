@@ -54,7 +54,7 @@ const CORE_RETURN_HOSTS = new Set([
 ]);
 
 /** Hub brand apex hosts (push auth callback). Subdomains of these are also allowed. */
-const BRAND_RETURN_APEX = ["koryy.com", "tokyy.com"] as const;
+const BRAND_RETURN_APEX = ["koryy.com", "suumuu.com", "tokyy.com"] as const;
 
 function isBrandReturnHost(hostname: string): boolean {
   const host = hostname.toLowerCase();

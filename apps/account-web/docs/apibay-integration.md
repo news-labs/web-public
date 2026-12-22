@@ -39,7 +39,7 @@ Always allowed:
 
 - `account.newsfork.com`, `api.newsfork.com`, `www.newsfork.com`
 - `admin.newsfork.com`, `cms.newsfork.com` (F4/F5 handoff targets)
-- Brand apex (and subdomains): `koryy.com`, `tokyy.com` — **path must be** `/auth/callback`
+- Brand apex (and subdomains): `koryy.com`, `suumuu.com` (legacy `tokyy.com` stays allowed during the redirect period) — **path must be** `/auth/callback`
 - Optional extras: Pages env `ACCOUNT_RETURN_URL_HOSTS` (comma-separated hostnames)
 
 ## Canonical URLs
