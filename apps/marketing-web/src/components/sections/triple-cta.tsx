@@ -35,7 +35,7 @@ export function TripleCta() {
                 href={ch.href}
                 target={ch.external ? "_blank" : undefined}
                 rel={ch.external ? "noopener noreferrer" : undefined}
-                className="inline-flex w-full items-center justify-center rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+                className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
               >
                 {ch.cta}
               </Link>

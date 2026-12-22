@@ -223,3 +223,19 @@ html {
 :root[data-theme="light"] :global(.right-sidebar-panel) :global(nav) a[aria-current="true"] {
   color: #0284c7;
 }
+
+/* Touch targets (core-platform devdocs: platform/touch-target-guideline): >= 44px on phones, 24px+ on desktop.
+   Where a link sits in running text or a table cell the hit area grows with padding cancelled by a negative margin,
+   so layout does not change. */
+.logo-link { min-height: 44px; }
+site-search > button { min-width: 44px; min-height: 44px; }
+.sl-link-button { min-height: 44px; }
+.sl-markdown-content td a,
+.sl-markdown-content th a {
+  display: inline-block;
+  padding-block: 12px;
+  margin-block: -12px;
+}
+.sl-anchor-link { position: relative; }
+.sl-anchor-link::before { content: ""; position: absolute; inset: -10px -14px; }
+footer.sl-flex .meta a { padding-block: 12px; margin-block: -12px; }

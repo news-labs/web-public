@@ -69,14 +69,14 @@ export function CookieConsentBanner() {
                 onClick={() =>
                   applyConsent({ necessary: true, analytics: false, functional: false })
                 }
-                className="rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
+                className="rounded-md border border-border min-h-11 px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
               >
                 Accept necessary
               </button>
               <button
                 type="button"
                 onClick={() => setShowCustomize(true)}
-                className="rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
+                className="rounded-md border border-border min-h-11 px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
               >
                 Settings
               </button>
@@ -85,7 +85,7 @@ export function CookieConsentBanner() {
                 onClick={() =>
                   applyConsent({ necessary: true, analytics: true, functional: true })
                 }
-                className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
+                className="rounded-md bg-accent min-h-11 px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
               >
                 Accept all
               </button>
@@ -139,14 +139,14 @@ export function CookieConsentBanner() {
                 onClick={() =>
                   applyConsent({ necessary: true, analytics, functional })
                 }
-                className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
+                className="rounded-md bg-accent min-h-11 px-4 py-2 text-sm font-medium text-accent-foreground transition-opacity hover:opacity-90"
               >
                 Save preferences
               </button>
               <button
                 type="button"
                 onClick={() => setShowCustomize(false)}
-                className="rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
+                className="rounded-md border border-border min-h-11 px-4 py-2 text-sm font-medium transition-colors hover:bg-muted"
               >
                 Back
               </button>

@@ -35,7 +35,7 @@ export function FaqAccordion({
       </MotionReveal>
       {showDocsLink && (
         <MotionReveal delay={0.1} className="mt-8 text-center">
-          <Link href={`${DOCS_SITE_BASE_URL}/`} className="text-sm font-medium text-accent hover:underline">
+          <Link href={`${DOCS_SITE_BASE_URL}/`} className="inline-flex min-h-11 items-center text-sm font-medium text-accent hover:underline">
             More questions in the docs →
           </Link>
         </MotionReveal>

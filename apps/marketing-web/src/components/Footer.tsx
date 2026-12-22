@@ -59,7 +59,7 @@ const FOOTER_LINKS: Record<string, FooterLink[]> = {
 
 function FooterLinkItem({ link }: { link: FooterLink }) {
   const className =
-    "text-sm text-muted-foreground transition-colors hover:text-accent text-left";
+    "inline-flex min-h-11 min-w-11 items-center text-sm text-muted-foreground transition-colors hover:text-accent text-left md:min-h-0 md:min-w-0 md:py-1";
 
   if (link.action === "cookie-settings") {
     return (
@@ -92,7 +92,7 @@ export function Footer() {
           {Object.entries(FOOTER_LINKS).map(([title, links]) => (
             <div key={title}>
               <p className="mb-4 text-sm font-semibold text-foreground">{title}</p>
-              <ul className="space-y-3">
+              <ul className="space-y-0 md:space-y-2">
                 {links.map((link) => (
                   <li key={link.label}>
                     <FooterLinkItem link={link} />
@@ -103,12 +103,12 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 flex items-center gap-3">
+        <div className="-ml-3 mt-9 flex items-center">
           <a
             href="https://github.com/news-labs"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-muted-foreground transition-colors hover:text-accent"
+            className="inline-flex h-11 w-11 items-center justify-center text-muted-foreground transition-colors hover:text-accent"
             aria-label="GitHub"
           >
             <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
@@ -119,7 +119,7 @@ export function Footer() {
             href="https://x.com/newsfork"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-muted-foreground transition-colors hover:text-accent"
+            className="inline-flex h-11 w-11 items-center justify-center text-muted-foreground transition-colors hover:text-accent"
             aria-label="X (Twitter)"
           >
             <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">

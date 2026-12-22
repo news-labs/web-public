@@ -29,9 +29,9 @@ export const REVAMP_TYPO = {
 /** Primary pill CTA — Kinde-style rounded-full buttons */
 export const REVAMP_CTA = {
   primary:
-    "inline-flex items-center justify-center rounded-full bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-colors hover:bg-accent/90",
+    "inline-flex min-h-11 items-center justify-center rounded-full bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-colors hover:bg-accent/90",
   primaryLg:
     "inline-flex items-center justify-center rounded-full bg-accent px-8 py-3 text-base font-semibold text-accent-foreground shadow-sm transition-colors hover:bg-accent/90",
   secondary:
-    "inline-flex items-center justify-center rounded-full border border-border px-6 py-2.5 font-semibold text-foreground transition-colors hover:border-accent hover:text-accent",
+    "inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-2.5 font-semibold text-foreground transition-colors hover:border-accent hover:text-accent",
 } as const;

@@ -54,7 +54,7 @@ export function Navbar() {
           <ThemeToggle />
           <button
             type="button"
-            className="p-2 text-muted-foreground hover:text-foreground transition-colors"
+            className="p-3 text-muted-foreground hover:text-foreground transition-colors"
             onClick={() => setOpen(!open)}
             aria-label="Toggle menu"
           >

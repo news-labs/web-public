@@ -13,7 +13,7 @@ export function AuthFooter() {
       <nav className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
         {links.map((link, index) => (
           <span key={link.href} className="inline-flex items-center gap-3">
-            <a href={link.href} className="hover:text-foreground underline-offset-2 hover:underline">
+            <a href={link.href} className="inline-flex min-h-11 items-center hover:text-foreground underline-offset-2 hover:underline">
               {link.label}
             </a>
             {index < links.length - 1 && <span className="text-border" aria-hidden>·</span>}

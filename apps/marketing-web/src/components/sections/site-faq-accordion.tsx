@@ -21,7 +21,7 @@ export function SiteFAQAccordion({ items, defaultOpenIndex = null }: SiteFAQAcco
               type="button"
               aria-expanded={isOpen}
               onClick={() => setOpen(isOpen ? null : i)}
-              className="flex w-full items-start justify-between gap-3 text-left font-medium text-foreground outline-none"
+              className="-my-3 flex w-full items-start justify-between gap-3 py-3 text-left font-medium text-foreground outline-none"
             >
               <span>{item.q}</span>
               <NavChevronDownIcon

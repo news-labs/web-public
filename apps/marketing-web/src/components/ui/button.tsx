@@ -23,8 +23,8 @@ export function Button({
           "bg-transparent text-foreground hover:bg-muted": variant === "ghost",
         },
         {
-          "h-8 px-3 text-sm": size === "sm",
-          "h-10 px-5 text-sm": size === "md",
+          "h-11 px-3 text-sm md:h-8": size === "sm",
+          "h-11 px-5 text-sm md:h-10": size === "md",
           "h-12 px-7 text-base": size === "lg",
         },
         className
